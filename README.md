@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:06b6d4&text=Rocco%20Lavecchia&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Backend-focused&descSize=20&descAlignY=58&animation=fadeIn" alt="Rocco Lavecchia — Full Stack Developer" />
 
 <a href="https://portfolio-rocco.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=560&lines=I+build+APIs+with+FastAPI+%26+.NET;React+%2B+TypeScript+frontends;Shipping+TurnoGo%2C+a+booking+SaaS;Open+to+junior+Backend+%2F+Full+Stack+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=560&lines=I+build+APIs+with+FastAPI+%26+.NET;React+%2B+TypeScript+frontends;Shipping+SaaS+products+end+to+end;Open+to+junior+Backend+%2F+Full+Stack+roles" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -32,7 +32,7 @@ I build web apps end to end, from the database and REST API to the UI. What I en
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://turno-go-puce.vercel.app">
+<a href="https://github.com/wyn-code/TurnoGo">
   <img src="https://opengraph.githubassets.com/1/wyn-code/TurnoGo" alt="TurnoGo" width="100%" />
 </a>
 
@@ -45,8 +45,46 @@ Businesses set up employees, services and schedules, and their clients book onli
 
 `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker`
 
-[🌐 Live demo](https://turno-go-puce.vercel.app) · [Frontend](https://github.com/wyn-code/TurnoGo) · [Backend](https://github.com/wyn-code/TurnoGo_back)
+[Frontend](https://github.com/wyn-code/TurnoGo) · [Backend](https://github.com/wyn-code/TurnoGo_back)
 <sub>UTN final project, built with Bruno Massoco</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://calculadora-impuestos.vercel.app">
+  <img src="assets/totalimport.webp" alt="TotalImport screenshot" width="100%" />
+</a>
+
+**🌎 TotalImport: import cost calculator**
+Estimates taxes and total cost of importing goods into Argentina and compares import regimes.
+
+- FastAPI rules engine with SQLAlchemy, Alembic and pytest
+- Validated forms (React Hook Form + Zod), charts and PDF export
+- GSAP animations and a fully responsive UI
+
+`FastAPI` `React` `TypeScript` `TanStack Query` `Tailwind`
+
+[🌐 Live demo](https://calculadora-impuestos.vercel.app) · [Repository](https://github.com/lavecchiarocco/Calculadora-Impuestos)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://catalogo-jfrtecno.vercel.app">
+  <img src="assets/catalogo-jfrtecno.webp" alt="JFR Tecno catalog screenshot" width="100%" />
+</a>
+
+**🖥️ JFR Tecno: product catalog**
+Online catalog for a portable-monitor brand, with product pages, photo gallery and WhatsApp inquiries.
+
+- Content managed from Sanity CMS
+- Fast static site built with Astro
+
+`Astro` `Sanity` `Vercel`
+
+[🌐 Live site](https://catalogo-jfrtecno.vercel.app) · [Repository](https://github.com/facuso162/catalogo-jfrtecno)
+<sub>Built with facuso162</sub>
 
 </td>
 <td width="50%" valign="top">
