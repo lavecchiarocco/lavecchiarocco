@@ -32,8 +32,8 @@ I build web apps end to end, from the database and REST API to the UI. What I en
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wyn-code/TurnoGo">
-  <img src="https://opengraph.githubassets.com/1/wyn-code/TurnoGo" alt="TurnoGo" width="100%" />
+<a href="https://www.turnogo.app">
+  <img src="assets/turnogo.webp" alt="TurnoGo screenshot" width="100%" />
 </a>
 
 **📅 TurnoGo: booking SaaS**
@@ -45,7 +45,7 @@ Businesses set up employees, services and schedules, and their clients book onli
 
 `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker`
 
-[Frontend](https://github.com/wyn-code/TurnoGo) · [Backend](https://github.com/wyn-code/TurnoGo_back)
+[🌐 Live demo](https://www.turnogo.app) · [Frontend](https://github.com/wyn-code/TurnoGo) · [Backend](https://github.com/wyn-code/TurnoGo_back)
 <sub>UTN final project, built with Bruno Massoco</sub>
 
 </td>
